@@ -1,0 +1,8 @@
+{
+  "initial_state": null,
+  "panne_ts": null,
+  "backup_ts": "2026-12-19T23:49:59.032785",
+  "rto_target_min": 15,
+  "rpo_target_rows": 0,
+  "last_result": null
+}

@@ -1,0 +1,163 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Mar. Déc. 8 22:44:14 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connecté à la base de données cible : ORCL1 (DBID=1632812552)
+
+RMAN> RUN {
+2>   BACKUP AS COMPRESSED BACKUPSET DATABASE PLUS ARCHIVELOG;
+3>   DELETE NOPROMPT OBSOLETE;
+4> }
+5> CROSSCHECK BACKUP;
+6> LIST BACKUP SUMMARY;
+7> EXIT;
+
+Démarrage de backup dans 08/12/26
+journal en cours archivé
+utilisation du fichier de contrôle de la base de données cible au lieu du catalogue de récupération
+canal affecté : ORA_DISK_1
+canal ORA_DISK_1 : SID=745 type d'unité=DISK
+canal ORA_DISK_1 : démarrage de l'ensemble de sauvegarde compressé de journal d'archivage
+canal ORA_DISK_1 : insertion du(des) journal(aux) d'archivage dans l'ensemble de sauvegarde
+thread de journal d'archivage d'entrée=1 séquence=23 RECID=3 STAMP=1251494675
+thread de journal d'archivage d'entrée=1 séquence=24 RECID=4 STAMP=1251494759
+thread de journal d'archivage d'entrée=1 séquence=25 RECID=5 STAMP=1251499262
+thread de journal d'archivage d'entrée=1 séquence=26 RECID=6 STAMP=1251499455
+canal ORA_DISK_1 : démarrage de l'élément 1 dans 08/12/26
+canal ORA_DISK_1 : élément 1 terminé dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T224416_OKK220NH_.BKP balise=TAG20261208T224416 commentaire=NONE
+canal ORA_DISK_1 : ensemble de sauvegarde terminé, temps écoulé : 00:00:07
+Fin de backup dans 08/12/26
+
+Démarrage de backup dans 08/12/26
+utilisation du canal ORA_DISK_1
+canal ORA_DISK_1 : démarrage de l'ensemble de sauvegarde compressé de tous les fichiers de données
+canal ORA_DISK_1 : insertion du(des) fichier(s) de données dans l'ensemble de sauvegarde
+fichier de données en entrée, numéro=00001, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\SYSTEM01.DBF
+fichier de données en entrée, numéro=00003, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\SYSAUX01.DBF
+fichier de données en entrée, numéro=00004, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\UNDOTBS01.DBF
+fichier de données en entrée, numéro=00007, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\USERS01.DBF
+canal ORA_DISK_1 : démarrage de l'élément 1 dans 08/12/26
+canal ORA_DISK_1 : élément 1 terminé dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK2282O_.BKP balise=TAG20261208T224423 commentaire=NONE
+canal ORA_DISK_1 : ensemble de sauvegarde terminé, temps écoulé : 00:00:45
+canal ORA_DISK_1 : démarrage de l'ensemble de sauvegarde compressé de tous les fichiers de données
+canal ORA_DISK_1 : insertion du(des) fichier(s) de données dans l'ensemble de sauvegarde
+fichier de données en entrée, numéro=00010, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\SYSAUX01.DBF
+fichier de données en entrée, numéro=00009, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\SYSTEM01.DBF
+fichier de données en entrée, numéro=00011, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\UNDOTBS01.DBF
+fichier de données en entrée, numéro=00013, nom=D:\ORACLE_DATA\HOPITAL01.DBF
+fichier de données en entrée, numéro=00012, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\USERS01.DBF
+canal ORA_DISK_1 : démarrage de l'élément 1 dans 08/12/26
+canal ORA_DISK_1 : élément 1 terminé dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK23OFD_.BKP balise=TAG20261208T224423 commentaire=NONE
+canal ORA_DISK_1 : ensemble de sauvegarde terminé, temps écoulé : 00:00:15
+canal ORA_DISK_1 : démarrage de l'ensemble de sauvegarde compressé de tous les fichiers de données
+canal ORA_DISK_1 : insertion du(des) fichier(s) de données dans l'ensemble de sauvegarde
+fichier de données en entrée, numéro=00006, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\PDBSEED\SYSAUX01.DBF
+fichier de données en entrée, numéro=00005, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\PDBSEED\SYSTEM01.DBF
+fichier de données en entrée, numéro=00008, nom=C:\VN-ORACLE-BASE\ORADATA\ORCL1\PDBSEED\UNDOTBS01.DBF
+canal ORA_DISK_1 : démarrage de l'élément 1 dans 08/12/26
+canal ORA_DISK_1 : élément 1 terminé dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\8450EAE4CE024C90A0A668EF49416A1A\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK244LL_.BKP balise=TAG20261208T224423 commentaire=NONE
+canal ORA_DISK_1 : ensemble de sauvegarde terminé, temps écoulé : 00:00:15
+Fin de backup dans 08/12/26
+
+Démarrage de backup dans 08/12/26
+journal en cours archivé
+utilisation du canal ORA_DISK_1
+canal ORA_DISK_1 : démarrage de l'ensemble de sauvegarde compressé de journal d'archivage
+canal ORA_DISK_1 : insertion du(des) journal(aux) d'archivage dans l'ensemble de sauvegarde
+thread de journal d'archivage d'entrée=1 séquence=27 RECID=7 STAMP=1251499539
+canal ORA_DISK_1 : démarrage de l'élément 1 dans 08/12/26
+canal ORA_DISK_1 : élément 1 terminé dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T224539_OKK24MWY_.BKP balise=TAG20261208T224539 commentaire=NONE
+canal ORA_DISK_1 : ensemble de sauvegarde terminé, temps écoulé : 00:00:01
+Fin de backup dans 08/12/26
+
+Démarrage de Control File and SPFILE Autobackup dans 08/12/26
+descripteur d'élément=D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261208-01 commentaire=NONE
+Fin de Control File and SPFILE Autobackup dans 08/12/26
+
+la règle de validité RMAN sera appliquée à la commande
+la règle de validité RMAN est définie à la redondance 2
+utilisation du canal ORA_DISK_1
+Suppression des sauvegardes et copies obsolètes suivantes :
+Type                 Key    Completion Time    Filename/Handle
+-------------------- ------ ------------------ --------------------
+Ensemble de sauvegarde           3      07/12/26          
+  Elément de sauvegarde       3      07/12/26           D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0359DVUB_1_1.BKP
+Ensemble de sauvegarde           4      07/12/26          
+  Elément de sauvegarde       4      07/12/26           D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0459DVVP_1_1.BKP
+Ensemble de sauvegarde           5      07/12/26          
+  Elément de sauvegarde       5      07/12/26           D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0559E008_1_1.BKP
+Ensemble de sauvegarde           6      07/12/26          
+  Elément de sauvegarde       6      07/12/26           D:\BACKUP_ORACLE\RMAN\ARC_ORCL1_20261207_0659E00N_1_1.BKP
+Journal d'archivage          3      08/12/26           D:\BACKUP_ORACLE\FRA\ORCL1\ARCHIVELOG\2026_12_08\O1_MF_1_23_OKJXDM48_.ARC
+Ensemble de sauvegarde           7      07/12/26          
+  Elément de sauvegarde       7      07/12/26           D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261207-01
+Ensemble de sauvegarde           8      08/12/26          
+  Elément de sauvegarde       8      08/12/26           D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T212436_OKJXDNDR_.BKP
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0359DVUB_1_1.BKP RECID=3 STAMP=1251409868
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0459DVVP_1_1.BKP RECID=4 STAMP=1251409913
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0559E008_1_1.BKP RECID=5 STAMP=1251409928
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\ARC_ORCL1_20261207_0659E00N_1_1.BKP RECID=6 STAMP=1251409943
+journal d'archivage supprimé
+nom de journal d'archivage=D:\BACKUP_ORACLE\FRA\ORCL1\ARCHIVELOG\2026_12_08\O1_MF_1_23_OKJXDM48_.ARC RECID=3 STAMP=1251494675
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261207-01 RECID=7 STAMP=1251409945
+élément de sauvegarde supprimé
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T212436_OKJXDNDR_.BKP RECID=8 STAMP=1251494676
+7 objets supprimés
+
+
+utilisation du canal ORA_DISK_1
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T212443_OKJXDW7H_.BKP RECID=9 STAMP=1251494684
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T212443_OKJXG9JZ_.BKP RECID=10 STAMP=1251494729
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\8450EAE4CE024C90A0A668EF49416A1A\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T212443_OKJXGRRK_.BKP RECID=11 STAMP=1251494744
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T212600_OKJXH83P_.BKP RECID=12 STAMP=1251494760
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261208-00 RECID=13 STAMP=1251494761
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T224416_OKK220NH_.BKP RECID=14 STAMP=1251499456
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK2282O_.BKP RECID=15 STAMP=1251499464
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK23OFD_.BKP RECID=16 STAMP=1251499509
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\8450EAE4CE024C90A0A668EF49416A1A\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK244LL_.BKP RECID=17 STAMP=1251499524
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T224539_OKK24MWY_.BKP RECID=18 STAMP=1251499539
+élément de sauvegarde vérifié : repéré comme étant 'AVAILABLE'
+descripteur d'élément de sauvegarde=D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261208-01 RECID=19 STAMP=1251499541
+11 objets contre-vérifiés
+
+
+
+Liste des sauvegardes
+===============
+Key     TY LV S Device Type Completion Time #Pieces #Copies Compressed Tag
+------- -- -- - ----------- --------------- ------- ------- ---------- ---
+9       B  F  A DISK        08/12/26        1       1       YES        TAG20261208T212443
+10      B  F  A DISK        08/12/26        1       1       YES        TAG20261208T212443
+11      B  F  A DISK        08/12/26        1       1       YES        TAG20261208T212443
+12      B  A  A DISK        08/12/26        1       1       YES        TAG20261208T212600
+13      B  F  A DISK        08/12/26        1       1       NO         TAG20261208T212601
+14      B  A  A DISK        08/12/26        1       1       YES        TAG20261208T224416
+15      B  F  A DISK        08/12/26        1       1       YES        TAG20261208T224423
+16      B  F  A DISK        08/12/26        1       1       YES        TAG20261208T224423
+17      B  F  A DISK        08/12/26        1       1       YES        TAG20261208T224423
+18      B  A  A DISK        08/12/26        1       1       YES        TAG20261208T224539
+19      B  F  A DISK        08/12/26        1       1       NO         TAG20261208T224541
+
+Recovery Manager terminé.

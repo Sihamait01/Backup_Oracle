@@ -1,0 +1,23 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Jeu. Déc. 17 02:05:07 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connecté à la base de données cible : ORCL1 (DBID=1632812552)
+
+RMAN> RESTORE PLUGGABLE DATABASE ORCLPDB VALIDATE;
+2> EXIT;
+Démarrage de restore dans 17/12/26
+utilisation du fichier de contrôle de la base de données cible au lieu du catalogue de récupération
+canal affecté : ORA_DISK_1
+canal ORA_DISK_1 : SID=254 type d'unité=DISK
+
+canal ORA_DISK_1 : démarrage de la validation de l'ensemble de sauvegarde des fichiers de données
+canal ORA_DISK_1 : lecture de l'élément de sauvegarde D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_17\O1_MF_NNNDF_TAG20261217T015954_OL6JL89P_.BKP
+canal ORA_DISK_1 : descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_17\O1_MF_NNNDF_TAG20261217T015954_OL6JL89P_.BKP balise=TAG20261217T015954
+canal ORA_DISK_1 : restauration de l'élément de sauvegarde 1
+canal ORA_DISK_1 : validation terminée, temps écoulé : 00:00:25
+Fin de restore dans 17/12/26
+
+Recovery Manager terminé.

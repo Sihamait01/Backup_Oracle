@@ -1,0 +1,83 @@
+
+Recovery Manager: Release 19.0.0.0.0 - Production on Mar. Déc. 8 23:02:51 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+connecté à la base de données cible : ORCL1 (DBID=1632812552)
+
+RMAN> CATALOG START WITH 'D:\Backup_Oracle\FRA\' NOPROMPT;
+2> CATALOG START WITH 'D:\Backup_Oracle\RMAN\' NOPROMPT;
+3> RESTORE PLUGGABLE DATABASE ORCLPDB;
+4> RECOVER PLUGGABLE DATABASE ORCLPDB;
+5> ALTER PLUGGABLE DATABASE ORCLPDB OPEN;
+6> EXIT;
+utilisation du fichier de contrôle de la base de données cible au lieu du catalogue de récupération
+recherche de tous les fichiers correspondant au modèle D:\Backup_Oracle\FRA\
+
+Liste des fichiers inconnus de la base de données
+=====================================
+Nom de fichier : D:\BACKUP_ORACLE\FRA\ORCL1\ARCHIVELOG\2026_12_08\O1_MF_1_23_OKJXDM48_.ARC
+Nom de fichier : D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T212436_OKJXDNDR_.BKP
+catalogage des fichiers...
+catalogage terminé
+
+Liste des fichiers catalogués
+=======================
+Nom de fichier : D:\BACKUP_ORACLE\FRA\ORCL1\ARCHIVELOG\2026_12_08\O1_MF_1_23_OKJXDM48_.ARC
+Nom de fichier : D:\BACKUP_ORACLE\FRA\ORCL1\BACKUPSET\2026_12_08\O1_MF_ANNNN_TAG20261208T212436_OKJXDNDR_.BKP
+
+recherche de tous les fichiers correspondant au modèle D:\Backup_Oracle\RMAN\
+
+Liste des fichiers inconnus de la base de données
+=====================================
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\ARC_ORCL1_20261207_0659E00N_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261207-01
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0359DVUB_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0459DVVP_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0559E008_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\SNAPCF_ORCL1.F
+catalogage des fichiers...
+catalogage terminé
+
+Liste des fichiers catalogués
+=======================
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\ARC_ORCL1_20261207_0659E00N_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\CTL_C-1632812552-20261207-01
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0359DVUB_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0459DVVP_1_1.BKP
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\DB_ORCL1_20261207_0559E008_1_1.BKP
+
+Liste des fichiers qui n'étaient pas catalogués
+=======================================
+Nom de fichier : D:\BACKUP_ORACLE\RMAN\SNAPCF_ORCL1.F
+  RMAN-07519: Cause : erreur lors du catalogage. Voir le fichier d'alertes.
+
+Démarrage de restore dans 08/12/26
+canal affecté : ORA_DISK_1
+canal ORA_DISK_1 : SID=745 type d'unité=DISK
+
+canal ORA_DISK_1 : démarrage de la restauration de l'ensemble de sauvegarde des fichiers de données
+canal ORA_DISK_1 : définition du ou des fichiers de données à restaurer à partir de l'ensemble de sauvegarde
+canal ORA_DISK_1 : restauration du fichier de données 00009 vers C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\SYSTEM01.DBF
+canal ORA_DISK_1 : restauration du fichier de données 00010 vers C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\SYSAUX01.DBF
+canal ORA_DISK_1 : restauration du fichier de données 00011 vers C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\UNDOTBS01.DBF
+canal ORA_DISK_1 : restauration du fichier de données 00012 vers C:\VN-ORACLE-BASE\ORADATA\ORCL1\ORCLPDB\USERS01.DBF
+canal ORA_DISK_1 : restauration du fichier de données 00013 vers D:\ORACLE_DATA\HOPITAL01.DBF
+canal ORA_DISK_1 : lecture de l'élément de sauvegarde D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK23OFD_.BKP
+canal ORA_DISK_1 : descripteur d'élément=D:\BACKUP_ORACLE\FRA\ORCL1\724FC0CFE9E9441393AEECCCD734B850\BACKUPSET\2026_12_08\O1_MF_NNNDF_TAG20261208T224423_OKK23OFD_.BKP balise=TAG20261208T224423
+canal ORA_DISK_1 : restauration de l'élément de sauvegarde 1
+canal ORA_DISK_1 : restauration terminée, temps écoulé : 00:00:25
+Fin de restore dans 08/12/26
+
+Démarrage de recover dans 08/12/26
+utilisation du canal ORA_DISK_1
+
+démarrage de la restauration physique
+restauration physique terminée, temps écoulé : 00:00:00
+
+Fin de recover dans 08/12/26
+
+Instruction traitée
+
+Recovery Manager terminé.

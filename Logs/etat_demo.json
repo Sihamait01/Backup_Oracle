@@ -1,0 +1,89 @@
+{
+  "initial_state": {
+    "PATIENTS": "5",
+    "MEDECINS": "3",
+    "RENDEZ_VOUS": "5",
+    "CONSULTATIONS": "3",
+    "HASH_RDV": "9703017123"
+  },
+  "panne_ts": "2026-12-19T23:52:05.054759",
+  "backup_ts": "2026-12-19T23:49:59.032785",
+  "rto_target_min": 15,
+  "rpo_target_rows": 0,
+  "last_result": {
+    "generated_at": "19/12/2026 23:53:10",
+    "panne": "19/12/2026 23:52:05",
+    "fin": "19/12/2026 23:53:10",
+    "rto_sec": 65.569748,
+    "tech_sec": 19.88582,
+    "rto_target_min": 15,
+    "rpo_target_rows": 0,
+    "rpo_label": "0 ligne(s) perdue(s)",
+    "rto_status": "Conforme",
+    "rpo_status": "Conforme",
+    "checks": [
+      {
+        "Contrôle": "Ouverture de ORCLPDB en lecture/écriture",
+        "Résultat": "ORCLPDB/READ WRITE",
+        "Statut": "Conforme"
+      },
+      {
+        "Contrôle": "Effectifs des tables identiques à l'état de référence",
+        "Résultat": "Identiques",
+        "Statut": "Conforme"
+      },
+      {
+        "Contrôle": "Empreinte d'intégrité HASH_RDV",
+        "Résultat": "Identique",
+        "Statut": "Conforme"
+      }
+    ],
+    "compare": [
+      {
+        "Indicateur": "PATIENTS",
+        "Avant sinistre": "5",
+        "Après restauration": "5",
+        "Statut": "Identique"
+      },
+      {
+        "Indicateur": "MEDECINS",
+        "Avant sinistre": "3",
+        "Après restauration": "3",
+        "Statut": "Identique"
+      },
+      {
+        "Indicateur": "RENDEZ_VOUS",
+        "Avant sinistre": "5",
+        "Après restauration": "5",
+        "Statut": "Identique"
+      },
+      {
+        "Indicateur": "CONSULTATIONS",
+        "Avant sinistre": "3",
+        "Après restauration": "3",
+        "Statut": "Identique"
+      },
+      {
+        "Indicateur": "HASH_RDV",
+        "Avant sinistre": "9703017123",
+        "Après restauration": "9703017123",
+        "Statut": "Identique"
+      }
+    ],
+    "phases": [
+      {
+        "Phase": "Rapatriement des sauvegardes",
+        "Durée": "0 min 00 s"
+      },
+      {
+        "Phase": "Restauration, récupération et ouverture",
+        "Durée": "0 min 16 s"
+      },
+      {
+        "Phase": "Contrôles d'intégrité",
+        "Durée": "0 min 02 s"
+      }
+    ],
+    "overall_ok": true
+  }
+}
